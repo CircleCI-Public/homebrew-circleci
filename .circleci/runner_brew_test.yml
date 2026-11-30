@@ -27,7 +27,7 @@ workflows:
 jobs:
   install_and_run:
     macos:
-      xcode: 16.2.0
+      xcode: "26.6"
     resource_class: m4pro.medium
     steps:
       - checkout
