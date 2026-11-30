@@ -1,12 +1,12 @@
 cask "circleci-runner" do
 
-  version "3.1.14"
+  version "3.1.15"
   name "circleci-runner"
   desc "The self-hosted runner agent for CircleCI"
   homepage "https://circleci.com/docs/2.0/runner-overview/"
 
-  intelSHA = "1aa3347a5e46b7f97b57fcbd5b4b0baa54b1cdf62106cf41227b12b3ed990ac4"
-  armSHA = "6d16237f71bacc658c7b201adad7cba6b2a8b01f8e1cc59231a0fbf2f0ba9fe6"
+  intelSHA = "115e8df36a426f0a6de41f30f08f808dba9f6aa31fc86804b2d91f92581de871"
+  armSHA = "f861e826a470f1c8babd0488258953b90c780b8b5d7e984f2e618dfbe5de600e"
 
   if Hardware::CPU.intel?
     sha256 "#{intelSHA}"
