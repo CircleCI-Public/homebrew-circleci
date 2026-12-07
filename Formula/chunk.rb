@@ -5,13 +5,13 @@
 class Chunk < Formula
   desc "Chunk CLI by CircleCI"
   homepage "https://github.com/CircleCI-Public/chunk-cli"
-  version "0.7.224"
+  version "0.7.226"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/CircleCI-Public/chunk-cli/releases/download/v0.7.224/chunk-cli_Darwin_x86_64.tar.gz"
-      sha256 "c916a17d0cfffed06dcd7ecce96cb4c62fbd1d534efa012d025b60b40655efd8"
+      url "https://github.com/CircleCI-Public/chunk-cli/releases/download/v0.7.226/chunk-cli_Darwin_x86_64.tar.gz"
+      sha256 "10a2b383a0e7c918d9a867be4ac7b6d66eaaaca38d3965f7ae001e5bb1ab1aca"
 
       define_method(:install) do
         bin.install "chunk"
@@ -22,8 +22,8 @@ class Chunk < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/CircleCI-Public/chunk-cli/releases/download/v0.7.224/chunk-cli_Darwin_arm64.tar.gz"
-      sha256 "0dc64d62c92e505e1d32daec69d400b77516930c173133170b261e8a82fcbe03"
+      url "https://github.com/CircleCI-Public/chunk-cli/releases/download/v0.7.226/chunk-cli_Darwin_arm64.tar.gz"
+      sha256 "7f1d3aec33c1ebccdf476bb175cd84108465152dccfa6808a424c8d615039110"
 
       define_method(:install) do
         bin.install "chunk"
@@ -37,8 +37,8 @@ class Chunk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/CircleCI-Public/chunk-cli/releases/download/v0.7.224/chunk-cli_Linux_x86_64.tar.gz"
-      sha256 "63e557a8dce81bda852a91f436fc5f76cf7342a9300515ebb1c69a0c02ef81e0"
+      url "https://github.com/CircleCI-Public/chunk-cli/releases/download/v0.7.226/chunk-cli_Linux_x86_64.tar.gz"
+      sha256 "28c946bec815c57f375558bba9eb383585d5464c531a593e4c68f26f445ac3a5"
       define_method(:install) do
         bin.install "chunk"
         man1.install "share/man/man1/chunk.1"
@@ -48,8 +48,8 @@ class Chunk < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/CircleCI-Public/chunk-cli/releases/download/v0.7.224/chunk-cli_Linux_arm64.tar.gz"
-      sha256 "e9f19f5065e329c07306619d9ad52f9b4d10de55582e3b98bebecedf0d4a95e9"
+      url "https://github.com/CircleCI-Public/chunk-cli/releases/download/v0.7.226/chunk-cli_Linux_arm64.tar.gz"
+      sha256 "5ee1b90099852b7d47dbf49bba69720056cd0492f8b8baecf6b102ce0495ac78"
       define_method(:install) do
         bin.install "chunk"
         man1.install "share/man/man1/chunk.1"
