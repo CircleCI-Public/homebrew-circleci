@@ -34,6 +34,7 @@ jobs:
       - run:
           name: Install New Updated Package
           command: |
+            brew update
             brew tap circleci-public/circleci "$PWD"
             brew install --cask circleci-public/circleci/circleci-runner
 
